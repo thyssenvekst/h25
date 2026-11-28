@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Entwurf. Vor dem Livegang: Allow: / und Sitemap: https://www.h25.de/sitemap.xml
